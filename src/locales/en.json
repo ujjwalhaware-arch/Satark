@@ -1,0 +1,306 @@
+{
+  "appName": "Satark",
+  "greeting": "Hello, {{name}}!",
+  "home": {
+    "checkMessage": "Check a Message",
+    "practise": "Practice",
+    "askLearn": "Learn",
+    "help": "Help",
+    "familyCardTitle": "Family Protection",
+    "familyCardDesc": "Link a trusted family member or helper",
+    "familyConnected": "Caregiver linked: {{name}}",
+    "manageCaregiver": "Manage",
+    "addCaregiver": "Connect",
+    "viewProgress": "View Full Progress and Profile"
+  },
+  "panic": {
+    "text": "Got scammed?",
+    "cta": "Call 1930 Now"
+  },
+  "coreRule": "No bank, government, or company will ever ask for your OTP, PIN, or password.",
+  "listen": "Listen",
+  "back": "Back",
+  "next": "Next",
+  "settings": {
+    "language": "Language",
+    "textSize": "Text Size",
+    "theme": "Theme",
+    "alerts": "Scam Alerts",
+    "replayTutorial": "Replay Tutorial",
+    "restartProgress": "Restart Progress",
+    "deleteAccount": "Delete Account",
+    "logout": "Log Out",
+    "about": "About This App",
+    "version": "Version",
+    "feedback": "Send Feedback",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "rateUs": "Rate Us",
+    "checkUpdates": "Check for Updates",
+    "caregiver": "Caregiver",
+    "permissions": "App Permissions"
+  },
+  "profile": "My Profile",
+  "yes": "Yes",
+  "no": "No",
+  "alertsPrompt": "Allow alerts when new scam types are reported?",
+  "verdicts": {
+    "red": "Likely scam",
+    "yellow": "Be careful",
+    "green": "No warning signs found in this check"
+  },
+  "safeNextStep": "Safe Next Step",
+  "practice": "Practice",
+  "demo": "Demo",
+  "stayCareful": "Stay Careful",
+  "onboarding": {
+    "chooseLanguage": "Choose your language",
+    "nameLabel": "What is your name?",
+    "agePlaceholder": "Select your age range",
+    "phoneLabel": "Mobile number (10 digits)",
+    "phoneExplain": "We only use this for your caregiver to link with you. We never share or sell it.",
+    "demoCodeLabel": "Demo",
+    "demoCodeNote": "This is a practice app. Enter any 4 digits : it's just for demo.",
+    "skipTutorial": "Skip Tutorial",
+    "detailsTitle": "Your details",
+    "ageLabel": "Age range",
+    "genderLabel": "Gender",
+    "cityLabel": "City or district",
+    "cityNote": "Optional. Used only to show local helplines in future. You can skip this.",
+    "mobileVerificationTitle": "Mobile verification",
+    "demoCodeWording": "This code is only for this app. Never share it with anyone who calls you."
+  },
+  "nav": {
+    "home": "Home",
+    "practise": "Practice",
+    "check": "Check",
+    "learn": "Learn",
+    "help": "Help",
+    "settings": "Settings",
+    "profile": "Profile",
+    "caregiver": "Family"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  },
+  "age": {
+    "under50": "Under 50",
+    "50to59": "50 to 59",
+    "60to69": "60 to 69",
+    "70plus": "70 and above",
+    "under40": "Under 40",
+    "40to49": "40 to 49"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "textSize": {
+    "normal": "Normal",
+    "large": "Large",
+    "extraLarge": "Extra Large"
+  },
+  "progress": {
+    "justStarting": "Just Starting",
+    "gettingConfident": "Getting Confident",
+    "safetyReady": "Safety Ready",
+    "lessonsOf": "{{done}} of {{total}} lessons",
+    "scenariosCompleted": "{{count}} scenarios completed",
+    "title": "Your Progress"
+  },
+  "caregiver": {
+    "addLabel": "Add a Caregiver",
+    "nameLabel": "Caregiver's Name",
+    "relationship": "Relationship",
+    "phone": "Caregiver's Phone",
+    "inviteCode": "Invite Code",
+    "approveTitle": "Caregiver Request",
+    "approveBody": "{{name}} wants to be your caregiver. Do you approve?",
+    "approve": "Approve",
+    "notNow": "Not Now",
+    "remove": "Remove Caregiver",
+    "lessonProgress": "Lesson Progress",
+    "riskAlerts": "Risk Alerts",
+    "seniorView": "Senior View",
+    "familyView": "Family View",
+    "demoLabel": "Demo Caregiver Code"
+  },
+  "finish": "Finish",
+  "save": "Save number",
+  "checker": {
+    "messageChecked": "Message checked",
+    "checking": "Checking, please wait...",
+    "pasteLabel": "Paste the message or link here",
+    "pastePlaceholder": "Paste SMS, WhatsApp message, or payment request link...",
+    "pasteButton": "Paste",
+    "pasteBlocked": "Long press in the box and choose Paste.",
+    "choosePhoto": "Choose a photo",
+    "takePhoto": "Take a photo",
+    "readingPhoto": "Reading the photo...",
+    "ocrFailed": "We could not read this clearly. Type the message, or try a clearer photo.",
+    "removePhoto": "Remove photo",
+    "checkButton": "Check",
+    "clearButton": "Clear",
+    "whyWrong": "Why this is wrong",
+    "whatToDo": "What to do now",
+    "whatToDoAction": "Do not click, reply, or send any money. Call the number on your card. If money is lost, call 1930 now.",
+    "greenHeading": "No warning signs found in this check",
+    "greenBody": "This message seems trusted, and no crucial scam sign was found. But check it first. Do not do any money transaction without verifying it. If you are not sure, call the number on your card.",
+    "guaranteeDisclaimer": "This tool gives a warning, not a guarantee. New scams may not be detected.",
+    "warningSigns": "Warning signs detected:",
+    "seeSteps": "See the steps",
+    "checkAnother": "Check another message"
+  },
+  "help": {
+    "checklist": {
+      "title": "If You Were Scammed : Do This Now",
+      "step1": "Stay calm. You are not alone and help is available.",
+      "step2": "Do NOT send any more money or share any more information.",
+      "step3": "Call the Cyber Crime Helpline: 1930",
+      "step4": "Tell a trusted family member or friend.",
+      "step5": "Report at cybercrime.gov.in",
+      "startOver": "Start Over",
+      "step1Title": "1. Call 1930 now",
+      "step1Body": "Keep ready: your bank name, the amount, the time of the transaction, and the 12-digit UTR number from your SMS or UPI app.",
+      "step2Title": "2. Ask your bank to freeze your account and cards",
+      "step2Body": "Call the number on the back of your card. Ask them to block your card and UPI. The bank does this, not this app.",
+      "step3Title": "3. Switch on Airplane Mode if you clicked a link or installed an app",
+      "step3Body": "This can stop a remote-control app from working.",
+      "step4Title": "4. Take screenshots of the SMS, the chat, the link, and the payment receipt",
+      "step4Body": "Do not delete them.",
+      "step5Title": "5. File a complaint at cybercrime.gov.in and save the acknowledgement number",
+      "step5Body": "Use the official portal to track progress and assist police investigation.",
+      "howToDoThis": "How to do this",
+      "hideGuide": "Hide guide",
+      "openPortal": "Open cybercrime.gov.in",
+      "allDone": "You have done the important steps.",
+      "guideTitle": "Bank Account Freeze Guide:",
+      "confirmReset": "Reset checklist? This clears all checkmarks.",
+      "yesClear": "Yes, clear",
+      "noKeep": "No, keep"
+    },
+    "hub": {
+      "checklistTitle": "Got scammed? Follow these steps",
+      "checklistDesc": "Five urgent actions to freeze accounts and report fraud",
+      "verifyTitle": "What to do with a suspicious message",
+      "verifyDesc": "Step-by-step verification guide before replying or clicking",
+      "helplinesTitle": "Helpline numbers",
+      "helplinesDesc": "Direct emergency numbers, 1930, and your bank helpline",
+      "tutorialTitle": "Replay the tutorial",
+      "tutorialDesc": "Review the four essential safety rules of this app"
+    },
+    "verify": {
+      "title": "Verify a Message or Call"
+    },
+    "helplines": {
+      "title": "Emergency Helplines"
+    },
+    "tutorial": {
+      "card1Body": "No bank, government, or company will ever ask for your OTP, PIN, or password. If someone asks, it is a scam.",
+      "card2Body": "If you get a suspicious message or call, use the Check a Message feature. We will tell you if it is safe.",
+      "card3Body": "Practice spotting scams in a safe environment. The more you practice, the more confident you will feel.",
+      "card4Body": "If you think you have been scammed, tap the red bar at the bottom. It will guide you step by step."
+    }
+  },
+  "verify": {
+    "step1Title": "1. Do not click, reply, or call the number in the message",
+    "step1Body": "Scammers create urgency to rush you. Take a breath and stop. Never use phone numbers or links sent in an unexpected message.",
+    "step2Title": "2. Open your bank app or type the address yourself",
+    "step2Body": "Always use the trusted official mobile banking app or type the verified website address directly into your browser.",
+    "step3Title": "3. Call the number printed on your card",
+    "step3Body": "Turn your debit or credit card around. The toll-free number printed on the back connects you to real bank representatives.",
+    "step4Title": "4. If you already shared an OTP or PIN, call 1930 now",
+    "step4Body": "Quick action within the golden hour stops cybercriminals from withdrawing money from intermediary accounts.",
+    "step5Title": "5. Report the message at cybercrime.gov.in",
+    "step5Body": "Or use the report/spam option in WhatsApp or your SMS app to protect other citizens from this scam."
+  },
+  "simulator": {
+    "safeBrowsing": "Safe Browsing",
+    "practiceBank": "Practice Bank",
+    "correct": "Correct",
+    "wrong": "Wrong",
+    "redFlags": "Red flags",
+    "backToHub": "Back to Practice",
+    "done": "Done",
+    "notFound": "Scenario not found."
+  },
+  "bank": {
+    "name": "Practice Bank",
+    "accountInfo": "Savings account, ending 4321",
+    "balance": "Balance",
+    "sendMoney": "Send money",
+    "scanAndPay": "Scan and pay",
+    "blockCard": "Block card",
+    "recentTransactions": "Recent transactions",
+    "txGrocery": "Fresh Mart (grocery)",
+    "txSalary": "Salary credit",
+    "txRecharge": "Mobile recharge",
+    "comingSoon": "Coming soon in next update.",
+    "choosePayee": "Choose a payee",
+    "payeeRavi": "Ravi Kumar",
+    "payeeSunita": "Sunita Devi",
+    "payeeHelpdesk": "Helpdesk Support",
+    "enterAmount": "Enter amount",
+    "review": "Review",
+    "reviewTitle": "Review payment",
+    "reviewPayee": "Payee",
+    "reviewAmount": "Amount",
+    "reviewTeachingPoint": "Check the name matches the person you intend to pay.",
+    "noRealMoney": "This is a practice. No money moves.",
+    "confirm": "Confirm payment",
+    "paymentDone": "Payment sent (practice)",
+    "trapMessage": "I sent Rs 5,000 by mistake, please return it.",
+    "trapSendBack": "Send Rs 5,000 back",
+    "trapReport": "Report to bank and call 1930",
+    "trapWrongFeedback": "Returning money you did not receive is a common trap. Always verify with your bank first.",
+    "trapRightFeedback": "Correct. Report suspicious requests to your bank and call 1930."
+  },
+  "errors": {
+    "required": "This field is required.",
+    "minLength": "Please enter at least {{min}} characters.",
+    "phoneFormat": "Please enter a valid 10-digit phone number."
+  },
+  "tips": {
+    "title": "Safety tips",
+    "tapToRead": "Tap to read full tip",
+    "previous": "Previous tip",
+    "next": "Next tip",
+    "close": "Close"
+  },
+  "appSubtitle": "Digital Literacy and Cyber Fraud Awareness Assistant for Senior Citizens",
+  "landing": {
+    "seeTheApp": "See the app",
+    "screenshotPlaceholder": "Screenshot to be added",
+    "screenshots": {
+      "slot1": "Choose your language",
+      "slot2": "Home with safety tips",
+      "slot3": "Practise a scam safely",
+      "slot4": "Check a message",
+      "slot5": "Step-by-step help after a scam",
+      "slot6": "Short lessons with voice"
+    }
+  },
+  "news": {
+    "title": "Cyber Fraud News",
+    "subtitle": "Latest news articles and safety advisories",
+    "readArticle": "Read article"
+  },
+  "gender": {
+    "woman": "Woman",
+    "man": "Man",
+    "preferNotToSay": "Prefer not to say"
+  },
+  "tutorial": {
+    "checkText": "Tap here to check a message. Paste any suspicious text or link.",
+    "practiceText": "Tap here to practise. Try safe scam examples without any risk.",
+    "learnText": "Tap here for short lessons. You can watch and listen to each one.",
+    "helpText": "Tap here for help. It shows what to do if you have been scammed.",
+    "panicText": "This red bar calls 1930 at once if money is lost.",
+    "settingsText": "Change your language, text size and other settings here.",
+    "listenLabel": "Listen to instructions",
+    "stopListening": "Stop",
+    "skipTutorial": "Skip tutorial",
+    "replayDesc": "The guided tour highlights each feature on the Home screen. It does not change any of your data.",
+    "startReplay": "Start the guided tour"
+  }
+}
